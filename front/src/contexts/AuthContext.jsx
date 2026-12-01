@@ -58,7 +58,6 @@ function AuthProvider({ children }) {
   const [{ user, token, isAuthenticated, isLoading, error }, dispatch] =
     useReducer(reducer, initialState);
 
-  // استرجاع جلسة المستخدم تلقائياً عند عمل Refresh
   useEffect(() => {
     const savedToken = localStorage.getItem(TOKEN_KEY);
 
