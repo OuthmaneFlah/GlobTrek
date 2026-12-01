@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+vendor/
+**/vendor/
+
+# Environment files (أسرار وبيانات قاعدة البيانات)
+.env
+**/.env
+.env.*
+!**/.env.example
+
+# Build & Cache
+dist/
+**/dist/
+public/build/
+public/hot
+storage/*.key
+storage/logs/*.log
+.phpunit.result.cache
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
