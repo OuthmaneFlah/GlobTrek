@@ -48,7 +48,6 @@ class AuthController extends Controller
             ]);
         }
 
-        // اختياري: حذف التوكنات القديمة أو الإبقاء عليها
         $token = $user->createToken('auth_token')->plainTextToken;
 
         return response()->json([
